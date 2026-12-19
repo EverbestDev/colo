@@ -61,6 +61,9 @@ function SignIn() {
           <p className="mt-5 flex items-center justify-center gap-2 text-center text-xs text-muted">
             <ShieldIcon className="size-4" /> Colo never holds your Pi. Members pay each other directly.
           </p>
+          <p className="mt-2 text-center text-xs text-muted">
+            By signing in you agree to the <a href="/terms" className="underline">Terms</a> and <a href="/privacy" className="underline">Privacy Policy</a>.
+          </p>
 
           {process.env.NODE_ENV !== "production" && <DevLogin onLogin={mockSignIn} busy={busy} />}
         </div>

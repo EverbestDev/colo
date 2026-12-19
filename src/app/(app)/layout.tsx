@@ -73,7 +73,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <footer className="hidden border-t border-line py-6 text-xs text-muted md:block">
         <div className="wrap flex justify-between">
           <span>This app works on the Pi Network. Colo is independent and not made by Pi Network.</span>
-          <span>Colo never holds your Pi.</span>
+          <span className="flex gap-4"><Link href="/privacy" className="hover:text-ink">Privacy</Link><Link href="/terms" className="hover:text-ink">Terms</Link><span>Colo never holds your Pi.</span></span>
         </div>
       </footer>
     </>

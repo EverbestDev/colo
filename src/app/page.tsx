@@ -146,7 +146,7 @@ export default function Landing() {
       <footer className="border-t border-line py-8 text-xs text-muted">
         <div className="wrap flex flex-col gap-2 sm:flex-row sm:justify-between">
           <span>This app works on the Pi Network. Colo is independent and not made by Pi Network.</span>
-          <span>Colo never holds your Pi.</span>
+          <span className="flex gap-4"><a href="/privacy" className="hover:text-ink">Privacy</a><a href="/terms" className="hover:text-ink">Terms</a><span>Colo never holds your Pi.</span></span>
         </div>
       </footer>
     </>
