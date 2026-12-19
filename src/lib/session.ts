@@ -19,13 +19,15 @@ export async function setSession(uid: string) {
     httpOnly: true,
     secure: true,
     sameSite: "none",
+    // Pi loads apps inside a frame, so the cookie must be partitioned to survive there.
+    partitioned: true,
     path: "/",
     maxAge: MAX_AGE,
   });
 }
 
 export async function clearSession() {
-  (await cookies()).delete(COOKIE);
+  (await cookies()).set(COOKIE, "", { httpOnly: true, secure: true, sameSite: "none", partitioned: true, path: "/", maxAge: 0 });
 }
 
 export async function sessionUid(): Promise<string | null> {
