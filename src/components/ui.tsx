@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const AVATAR_TONES = ["#0e9f6e", "#e07a4f", "#3b6fd8", "#9a5bd8", "#d4a017", "#d94f70", "#14808f", "#5a6b2f"];
@@ -73,10 +74,7 @@ export function ProgressRing({ value, size = 64, stroke = 7, track = "rgba(255,2
 export function Logo({ href = "/" }: { href?: string }) {
   return (
     <Link href={href} className="flex items-center gap-2" aria-label="Colo home">
-      <span className="relative grid size-9 place-items-center overflow-hidden rounded-[12px] bg-clay">
-        <span className="absolute inset-x-2 top-[9px] h-[3px] rounded-full bg-white/90" />
-        <span className="mt-1 size-4 rounded-full border-[3px] border-white" />
-      </span>
+      <Image src="/colo-mark.png" alt="" width={36} height={36} className="rounded-[11px]" priority />
       <span className="font-display text-[22px] tracking-tight">colo</span>
     </Link>
   );
