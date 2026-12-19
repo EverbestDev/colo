@@ -6,6 +6,8 @@
 
 Almost every Nigerian has an ajo story. Sometimes the weekly contributions paid someone's rent or school fees. Sometimes the collector stopped picking calls the week it was your turn. Colo keeps the tradition and removes the trust problem: members pay each round's collector **directly, wallet to wallet in Pi**, and Colo confirms every payment on the Pi blockchain and gives each member a public on-time score.
 
+**Live (Pi Testnet): [colo-ten.vercel.app](https://colo-ten.vercel.app)**. Open it in Pi Browser to sign in with Pi.
+
 > Built for the **Pi Next** hackathon. This app works on the Pi Network; Colo is independent and not made by Pi Network.
 
 ## How it works
