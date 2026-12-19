@@ -1,0 +1,14 @@
+import { fail, json, requireUid } from "@/lib/api";
+import { setWallet } from "@/lib/circles";
+import { accountExists, isPiAddress } from "@/lib/horizon";
+
+export async function PUT(req: Request) {
+  const uid = await requireUid();
+  if (typeof uid !== "string") return uid;
+  const { wallet } = (await req.json().catch(() => ({}))) as { wallet?: string };
+  const address = wallet?.trim().toUpperCase() ?? "";
+  if (!isPiAddress(address)) return fail("That isn't a Pi wallet address. It starts with G and has 56 characters.");
+  if (!(await accountExists(address))) return fail("This wallet isn't active on the Pi blockchain yet. Open Pi Wallet once to activate it.");
+  await setWallet(uid, address);
+  return json({ wallet: address });
+}
